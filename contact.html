@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Contact Jane Doe | Web Development Consultations</title>
+  <meta name="description" content="Get in touch for project inquiries, freelance availability, or accessibility consulting services.">
+  <link rel="canonical" href="https://example.com/contact.html">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+  <a href="#main-content" class="skip-link">Skip to main content</a>
+
+  <header class="site-header">
+    <div class="logo">JD</div>
+    <nav aria-label="Main Directory">
+      <ul class="nav-links">
+        <li><a href="index.html">Home</a></li>
+        <li><a href="projects.html">Projects</a></li>
+        <li><a href="contact.html" aria-current="page">Contact</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main id="main-content" tabindex="-1">
+    <section class="form-container" aria-labelledby="contact-heading">
+      <h1 id="contact-heading">Get In Touch</h1>
+      <p>Have an inquiry or project deployment question? Fill out the form below. All inputs are engineered for native keyboard-tabbing fluidity.</p>
+
+      <div id="form-alert" role="alert" aria-live="assertive" class="alert-box-hidden"></div>
+
+      <form action="#" method="POST" class="contact-form" novalidate>
+        
+        <div class="form-group">
+          <label for="username">Full Name <span aria-hidden="true">*</span></label>
+          <input 
+            type="text" 
+            id="username" 
+            name="username" 
+            required 
+            aria-required="true" 
+            autocomplete="name"
+            aria-describedby="name-hint">
+          <span id="name-hint" class="form-hint">Enter your full first and last name.</span>
+        </div>
+
+        <div class="form-group">
+          <label for="useremail">Email Address <span aria-hidden="true">*</span></label>
+          <input 
+            type="email" 
+            id="useremail" 
+            name="useremail" 
+            required 
+            aria-required="true" 
+            autocomplete="email">
+        </div>
+
+        <div class="form-group">
+          <label for="usermessage">Message <span aria-hidden="true">*</span></label>
+          <textarea 
+            id="usermessage" 
+            name="usermessage" 
+            rows="6" 
+            required 
+            aria-required="true"></textarea>
+        </div>
+
+        <button type="submit" class="submit-btn">Send Secure Message</button>
+      </form>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <p>&copy; 2026 Jane Doe. All rights reserved.</p>
+  </footer>
+
+</body>
+</html>

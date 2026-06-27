@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Projects Portfolio | Jane Doe</title>
+  <meta name="description" content="Explore engineered production-ready web development projects featuring accessible layouts, robust semantic code, and seamless UX patterns.">
+  <link rel="canonical" href="https://example.com/projects.html">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+  <a href="#main-content" class="skip-link">Skip to main content</a>
+
+  <header class="site-header">
+    <div class="logo">JD</div>
+    <nav aria-label="Main Directory">
+      <ul class="nav-links">
+        <li><a href="index.html">Home</a></li>
+        <li><a href="projects.html" aria-current="page">Projects</a></li>
+        <li><a href="contact.html">Contact</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main id="main-content" tabindex="-1">
+    <section class="portfolio-section" aria-labelledby="portfolio-heading">
+      <h1 id="portfolio-heading">Featured Engineering Projects</h1>
+      <p>A collection of applications developed under rigorous performance and accessibility audits.</p>
+      
+      <div class="projects-grid">
+        
+        <article class="project-card" aria-labelledby="proj1-title">
+          <img src="project1-thumbnail.jpg" alt="Dashboard layout displaying real-time analytical chart visualizations" class="project-img">
+          <h2 id="proj1-title">Accessible Analytics Platform</h2>
+          <p>An enterprise metrics dashboard fully optimized for screen reader navigation and low-vision accessibility patterns.</p>
+          <div class="project-actions">
+            <a href="#" class="btn" aria-label="View live analytics platform project">Live Demo</a>
+            <a href="#" class="btn secondary" aria-label="View source code for analytics platform on GitHub">Source Code</a>
+          </div>
+        </article>
+
+        <article class="project-card" aria-labelledby="proj2-title">
+          <img src="project2-thumbnail.jpg" alt="E-commerce store front with distinct category filters and accessible shopping cart modal window" class="project-img">
+          <h2 id="proj2-title">E-Commerce Application</h2>
+          <p>A performant online shopping portal with keyboard-navigable sliders and dynamic aria-live notifications.</p>
+          <div class="project-actions">
+            <a href="#" class="btn" aria-label="View live e-commerce application project">Live Demo</a>
+            <a href="#" class="btn secondary" aria-label="View source code for e-commerce application on GitHub">Source Code</a>
+          </div>
+        </article>
+
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <p>&copy; 2026 Jane Doe. All rights reserved.</p>
+  </footer>
+
+</body>
+</html>
